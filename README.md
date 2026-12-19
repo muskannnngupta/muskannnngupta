@@ -111,7 +111,7 @@ AI-based road damage detection and inspection prioritization system using YOLOv8
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
 </p>
 <p align="center">
-<a href="https://github.com/YOUR_GITHUB_USERNAME/ROADGUARD_REPO">View Project ↗</a>
+<a href="https://github.com/muskannnngupta/ROADGUARD_REPO">View Project ↗</a>
 </p>
 </td>
 <td width="50%">
@@ -125,14 +125,14 @@ Unified multimodal freight visibility platform with AI-based delay prediction an
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
 </p>
 <p align="center">
-<a href="https://github.com/YOUR_GITHUB_USERNAME/CARGOCHAIN_REPO">View Project ↗</a>
+<a href="https://github.com/muskannnngupta/CARGOCHAIN_REPO">View Project ↗</a>
 </p>
 </td>
 </tr>
 </table>
 
 <p align="center">
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
+<a href="https://github.com/muskannnngupta?tab=repositories">
 <img src="https://img.shields.io/badge/Explore%20All%20Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
@@ -143,13 +143,13 @@ Unified multimodal freight visibility platform with AI-based delay prediction an
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muskannnngupta&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muskannnngupta&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com?user=muskannnngupta&theme=tokyonight&hide_border=true" />
 
 </div>
 
