@@ -1,32 +1,65 @@
-<!-- 🌸 HEADER -->
+<!-- 🌸 PASTEL-PINK HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:A78BFA,100:E0BBE4&height=200&section=header&text=Muskan%20Gupta&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Developer%20%7C%20Curious%20Mind&descAlignY=60&descSize=16" width="100%"/>
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,38:FFDCE8,70:FFF2F7,100:E6D9F7&height=200&section=header&text=Muskan%20Gupta&fontSize=50&fontColor=6B3F5B&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Developer%20%7C%20Curious%20Mind&descAlignY=58&descSize=16&animation=fadeIn"
+  alt="Muskan Gupta pastel-pink waving header"
+  width="100%"
+/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Exploring+AI%2C+ML+%26+Generative+AI;Building+projects+and+learning+every+day;Turning+curiosity+into+code+%E2%9C%A8" alt="Typing SVG"/>
+<img
+  src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=21&duration=3000&pause=1000&color=C4638E&center=true&vCenter=true&width=650&lines=Hey+there!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Exploring+AI%2C+ML+%26+Generative+AI;Building+projects+and+learning+every+day;Turning+curiosity+into+code+%E2%9C%A8"
+  alt="Typing SVG introduction"
+/>
 
-<p>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<br/>
+
+<p align="center">
+  <a href="https://github.com/muskannnngupta">
+    <img src="https://img.shields.io/badge/GitHub-F8C8DC?style=for-the-badge&logo=github&logoColor=5E4657" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/muskannn-guptaa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-E6D9F7?style=for-the-badge&logo=linkedin&logoColor=5E4657" alt="LinkedIn"/>
   </a>
-  <a href="https://instagram.com/muskannn_guptaa">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <a href="https://www.instagram.com/muskannn_guptaa">
+    <img src="https://img.shields.io/badge/Instagram-FFD6E8?style=for-the-badge&logo=instagram&logoColor=5E4657" alt="Instagram"/>
   </a>
   <a href="mailto:muskangupta5465@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-F5E1F7?style=for-the-badge&logo=gmail&logoColor=5E4657" alt="Email"/>
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=8B5CF6&style=flat-square" alt="Profile views"/>
+<img
+  src="https://komarev.com/ghpvc/?username=muskannnngupta&label=Profile%20Views&color=D884A3&style=flat-square"
+  alt="Profile views counter"
+/>
 
 </div>
 
----
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
 
 ## 🌷 About Me
+
+<!--
+  📸 PROFILE PICTURE SLOT
+  No profile picture was found in this repository.
+  Once you add your image (for example: assets/profile.png) or choose your image URL,
+  uncomment the <table> layout below and replace the code block + intro below it
+  so your photo sits aesthetically beside your introduction.
+
+<table>
+  <tr>
+    <td width="30%" align="center" valign="middle">
+      <img src="./assets/profile.png" alt="Muskan Gupta" width="190" />
+    </td>
+    <td width="70%" valign="middle">
+      Place your About Me Python snippet and highlights here
+    </td>
+  </tr>
+</table>
+-->
 
 ```python
 class MuskanGupta:
@@ -60,135 +93,207 @@ me = MuskanGupta()
 me.say_hi()
 ```
 
+<br/>
+
 - 🌱 Currently exploring **Machine Learning, Generative AI, LLMs, LangChain & LangGraph**.
 - 👯 Looking to collaborate on **Python, AI/ML and Open-Source Projects**.
 - 💬 Ask me about **Python, C++, DSA, Web Development and Machine Learning**.
 - 🎯 Working towards **GSoC 2027 and exciting software engineering opportunities**.
-- 📫 Reach me at **muskangupta5465@gmail.com**.
+- 📫 Reach me at **[muskangupta5465@gmail.com](mailto:muskangupta5465@gmail.com)**.
 - ⚡ Fun fact: **My code works... don't ask me how.** 😂
 
----
+<br/>
 
-## 🛠️ Tech Stack & Tools
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
 
-### Programming Languages
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript" />
-</p>
+## 🎀 Tech Stack & Tools
 
-### Web Development & Databases
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mongodb,mysql,postgres" />
-</p>
-
-### AI / ML & Data Science
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-</p>
-
-### Developer Tools
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
-</p>
-
----
-
-## 🚀 Featured Projects
+<div align="center">
 
 <table>
-<tr>
-<td width="50%">
-<h3 align="center">🛣️ RoadGuard AI</h3>
-<p align="center">
-AI-based road damage detection and inspection prioritization system using YOLOv8 and FastAPI.
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
-</p>
-<p align="center">
-<a href="https://github.com/muskannnngupta/ROADGUARD_REPO">View Project ↗</a>
-</p>
-</td>
-<td width="50%">
-<h3 align="center">📦 CargoChain</h3>
-<p align="center">
-Unified multimodal freight visibility platform with AI-based delay prediction and intelligent decision support.
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
-</p>
-<p align="center">
-<a href="https://github.com/muskannnngupta/CARGOCHAIN_REPO">View Project ↗</a>
-</p>
-</td>
-</tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>💻 Programming Languages</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript&theme=light" alt="Python, C++, Java, JavaScript"/>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>🌐 Web Development & Databases</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mongodb,mysql,postgres&theme=light&perline=4" alt="HTML, CSS, Bootstrap, Node.js, Express, MongoDB, MySQL, PostgreSQL"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h4>🤖 AI / ML & Data Science</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python"/>
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Pandas-F8C8DC?style=for-the-badge&logo=pandas&logoColor=5E4657" alt="Pandas"/>
+        <img src="https://img.shields.io/badge/NumPy-E6D9F7?style=for-the-badge&logo=numpy&logoColor=5E4657" alt="NumPy"/>
+        <img src="https://img.shields.io/badge/Scikit--Learn-FFD6E8?style=for-the-badge&logo=scikitlearn&logoColor=5E4657" alt="Scikit-Learn"/>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h4>🛠️ Developer Tools</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=light" alt="Git, GitHub, VS Code, Postman, Linux"/>
+      </p>
+    </td>
+  </tr>
 </table>
 
-<p align="center">
-<a href="https://github.com/muskannnngupta?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20All%20Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+</div>
 
----
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
+
+## ✨ Featured Projects
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🛣️ RoadGuard AI</h3>
+      <p>
+        AI-based road damage detection and inspection prioritization system using YOLOv8 and FastAPI.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-F8C8DC?style=flat-square&logo=python&logoColor=5E4657" alt="Python"/>
+        <img src="https://img.shields.io/badge/YOLOv8-E6D9F7?style=flat-square" alt="YOLOv8"/>
+        <img src="https://img.shields.io/badge/FastAPI-FFD6E8?style=flat-square&logo=fastapi&logoColor=5E4657" alt="FastAPI"/>
+      </p>
+      <p>
+        <a href="https://github.com/muskannnngupta/RoadGuardAI">
+          <img src="https://img.shields.io/badge/View%20Project%20%E2%86%97-E8A6C1?style=for-the-badge&logo=github&logoColor=5E4657" alt="View RoadGuard AI"/>
+        </a>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>📦 CargoChain</h3>
+      <p>
+        Unified multimodal freight visibility platform with AI-based delay prediction and intelligent decision support.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-F8C8DC?style=flat-square&logo=python&logoColor=5E4657" alt="Python"/>
+        <img src="https://img.shields.io/badge/FastAPI-FFD6E8?style=flat-square&logo=fastapi&logoColor=5E4657" alt="FastAPI"/>
+        <img src="https://img.shields.io/badge/React-E6D9F7?style=flat-square&logo=react&logoColor=5E4657" alt="React"/>
+      </p>
+      <p>
+        <em>Repository link coming soon</em>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<a href="https://github.com/muskannnngupta?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20All%20Repositories-D884A3?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories"/>
+</a>
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muskannnngupta&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muskannnngupta&layout=compact&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img
+    width="53%"
+    src="https://github-readme-stats.vercel.app/api?username=muskannnngupta&show_icons=true&hide_border=false&rank_icon=github&bg_color=FFF5F9&border_color=F5D0E0&title_color=C4638E&text_color=5E4657&icon_color=E295B5&ring_color=C9B6E4&border_radius=12"
+    alt="Muskan Gupta's GitHub Stats"
+  />
+  <img
+    width="45%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=muskannnngupta&layout=compact&hide_border=false&bg_color=FFF5F9&border_color=F5D0E0&title_color=C4638E&text_color=5E4657&border_radius=12&card_width=335"
+    alt="Muskan Gupta's Top Languages"
+  />
+</p>
 
 <br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=muskannnngupta&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img
+    width="70%"
+    src="https://streak-stats.demolab.com?user=muskannnngupta&hide_border=false&background=FFF5F9&border=F5D0E0&stroke=F2D5E3&ring=E295B5&fire=D4749E&currStreakNum=6B3F5B&sideNums=6B3F5B&currStreakLabel=C4638E&sideLabels=C4638E&dates=8F6F87&border_radius=12"
+    alt="Muskan Gupta's GitHub Streak"
+  />
+</p>
 
 </div>
 
----
+<br/>
 
-## 🐍 Contribution Journey
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
 
-
-
-
-<h2 align="center">🐍 My Contribution Journey</h2>
+## 🐍 My Contribution Journey
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/muskannnngupta/muskannnngupta/output/github-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/muskannnngupta/muskannnngupta/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/muskannnngupta/muskannnngupta/output/github-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/muskannnngupta/muskannnngupta/output/github-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
 </div>
 
+<br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
 
+## 💌 Let's Connect & Build Something Together!
 
----
-
-## 🤝 Let's Connect & Build Something Together!
+<div align="center">
 
 I'm always excited to connect with developers, explore new technologies and collaborate on interesting projects.
 
+<br/>
+
 <p align="center">
-<a href="https://www.linkedin.com/in/muskannn-guptaa/">LinkedIn</a> •
-<a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a> •
-<a href="mailto:muskangupta5465@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/muskannn-guptaa/">
+    <img src="https://img.shields.io/badge/LinkedIn-E6D9F7?style=flat-square&logo=linkedin&logoColor=5E4657" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/muskannnngupta">
+    <img src="https://img.shields.io/badge/GitHub-F8C8DC?style=flat-square&logo=github&logoColor=5E4657" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/muskannn_guptaa">
+    <img src="https://img.shields.io/badge/Instagram-FFD6E8?style=flat-square&logo=instagram&logoColor=5E4657" alt="Instagram"/>
+  </a>
+  &nbsp;
+  <a href="mailto:muskangupta5465@gmail.com">
+    <img src="https://img.shields.io/badge/Email-F5E1F7?style=flat-square&logo=gmail&logoColor=5E4657" alt="Email"/>
+  </a>
 </p>
 
-<div align="center">
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E0BBE4,50:A78BFA,100:6C63FF&height=120&section=footer"/>
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:E6D9F7,45:FFDCE8,100:F8C8DC&height=120&section=footer"
+  alt="Pastel-pink waving footer"
+  width="100%"
+/>
 
-**"Learning never stops, and neither does curiosity."** 💜
+**"Learning never stops, and neither does curiosity."** 💗
 
 </div>
