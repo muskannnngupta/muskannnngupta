@@ -1,26 +1,184 @@
-<h1 align="center">Hi 👋, I'm Muskan Gupta</h1>
-<h3 align="center">Aspiring AI/ML Engineer | Exploring Data Science & Building Innovative Solutions 🚀</h3>
+<!-- 🌸 HEADER -->
+<div align="center">
 
-- 🌱 I’m currently learning **Machine Learning, Generative AI, LLMs, LangChain & LangGraph**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:A78BFA,100:E0BBE4&height=200&section=header&text=Muskan%20Gupta&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Developer%20%7C%20Curious%20Mind&descAlignY=60&descSize=16" width="100%"/>
 
-- 👯 I’m looking to collaborate on **Python, Machine Learning & Open-Source Projects**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Exploring+AI%2C+ML+%26+Generative+AI;Building+projects+and+learning+every+day;Turning+curiosity+into+code+%E2%9C%A8" alt="Typing SVG"/>
 
-- 👨‍💻 All of my projects are available at [Github](Github)
-
-- 💬 Ask me about **Python, C++, DSA, Web Development & Machine Learning**
-
-- 📫 How to reach me **muskangupta5465@gmail.com**
-
-- ⚡ Fun fact **My code works... don't ask me how.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/ muskannn-guptaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/ muskannn-guptaa" height="30" width="40" /></a>
-<a href="https://instagram.com/muskannn_guptaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="muskannn_guptaa" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/https://www.codechef.com/users/glbitm_631" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="https://www.codechef.com/users/glbitm_631" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/https://codeforces.com/profile/muskan_gupta_code4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="https://codeforces.com/profile/muskan_gupta_code4" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/muskaaaaaaannn/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/muskaaaaaaannn/" height="30" width="40" /></a>
+<p>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/muskannn-guptaa/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://instagram.com/muskannn_guptaa">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="mailto:muskangupta5465@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=8B5CF6&style=flat-square" alt="Profile views"/>
+
+</div>
+
+---
+
+## 🌷 About Me
+
+```python
+class MuskanGupta:
+
+    def __init__(self):
+        self.name = "Muskan Gupta"
+        self.role = "Aspiring AI/ML Engineer"
+        self.education = "B.Tech CSE (Data Science)"
+        self.location = "India 🇮🇳"
+
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Generative AI & LLMs",
+            "Data Science",
+            "Open Source"
+        ]
+
+        self.currently_learning = [
+            "LLMs",
+            "LangChain",
+            "LangGraph",
+            "Generative AI"
+        ]
+
+    def say_hi(self):
+        print("Thanks for visiting my profile! Let's connect 🚀")
+
+
+me = MuskanGupta()
+me.say_hi()
+```
+
+- 🌱 Currently exploring **Machine Learning, Generative AI, LLMs, LangChain & LangGraph**.
+- 👯 Looking to collaborate on **Python, AI/ML and Open-Source Projects**.
+- 💬 Ask me about **Python, C++, DSA, Web Development and Machine Learning**.
+- 🎯 Working towards **GSoC 2027 and exciting software engineering opportunities**.
+- 📫 Reach me at **muskangupta5465@gmail.com**.
+- ⚡ Fun fact: **My code works... don't ask me how.** 😂
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Programming Languages
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,cpp,java,javascript" />
+</p>
+
+### Web Development & Databases
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mongodb,mysql,postgres" />
+</p>
+
+### AI / ML & Data Science
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+</p>
+
+### Developer Tools
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">🛣️ RoadGuard AI</h3>
+<p align="center">
+AI-based road damage detection and inspection prioritization system using YOLOv8 and FastAPI.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
+</p>
+<p align="center">
+<a href="https://github.com/YOUR_GITHUB_USERNAME/ROADGUARD_REPO">View Project ↗</a>
+</p>
+</td>
+<td width="50%">
+<h3 align="center">📦 CargoChain</h3>
+<p align="center">
+Unified multimodal freight visibility platform with AI-based delay prediction and intelligent decision support.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black"/>
+</p>
+<p align="center">
+<a href="https://github.com/YOUR_GITHUB_USERNAME/CARGOCHAIN_REPO">View Project ↗</a>
+</p>
+</td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect & Build Something Together!
+
+I'm always excited to connect with developers, explore new technologies and collaborate on interesting projects.
+
+<p align="center">
+<a href="https://www.linkedin.com/in/muskannn-guptaa/">LinkedIn</a> •
+<a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a> •
+<a href="mailto:muskangupta5465@gmail.com">Email</a>
+</p>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E0BBE4,50:A78BFA,100:6C63FF&height=120&section=footer"/>
+
+**"Learning never stops, and neither does curiosity."** 💜
+
+</div>
