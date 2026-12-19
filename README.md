@@ -157,11 +157,17 @@ Unified multimodal freight visibility platform with AI-based delay prediction an
 
 ## 🐍 Contribution Journey
 
+
+<h2 align="center">🐍 My Contribution Journey</h2>
+
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" alt="GitHub Contribution Snake" width="100%"/>
-
+  <img
+    src="https://raw.githubusercontent.com/muskannnngupta/muskannnngupta/output/github-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </div>
+
 
 ---
 
