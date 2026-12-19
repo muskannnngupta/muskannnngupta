@@ -1,16 +1,36 @@
 <!-- 🌸 PASTEL-PINK HEADER -->
 <div align="center">
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,38:FFDCE8,70:FFF2F7,100:E6D9F7&height=200&section=header&text=Muskan%20Gupta&fontSize=50&fontColor=6B3F5B&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Developer%20%7C%20Curious%20Mind&descAlignY=58&descSize=16&animation=fadeIn"
-  alt="Muskan Gupta pastel-pink waving header"
-  width="100%"
-/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3D2436,40:59344D,75:442C4A,100:2E213D&height=200&section=header&text=Muskan%20Gupta&fontSize=50&fontColor=FFE4EE&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Developer%20%7C%20Curious%20Mind&descAlignY=58&descSize=16&animation=fadeIn"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,38:FFDCE8,70:FFF2F7,100:E6D9F7&height=200&section=header&text=Muskan%20Gupta&fontSize=50&fontColor=6B3F5B&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Developer%20%7C%20Curious%20Mind&descAlignY=58&descSize=16&animation=fadeIn"
+  />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:F8C8DC,38:FFDCE8,70:FFF2F7,100:E6D9F7&height=200&section=header&text=Muskan%20Gupta&fontSize=50&fontColor=6B3F5B&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer%20%7C%20Developer%20%7C%20Curious%20Mind&descAlignY=58&descSize=16&animation=fadeIn"
+    alt="Muskan Gupta pastel-pink waving header"
+    width="100%"
+  />
+</picture>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=21&duration=3000&pause=1000&color=C4638E&center=true&vCenter=true&width=650&lines=Hey+there!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Exploring+AI%2C+ML+%26+Generative+AI;Building+projects+and+learning+every+day;Turning+curiosity+into+code+%E2%9C%A8"
-  alt="Typing SVG introduction"
-/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=21&duration=3000&pause=1000&color=F8C8DC&center=true&vCenter=true&width=650&lines=Hey+there!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Exploring+AI%2C+ML+%26+Generative+AI;Building+projects+and+learning+every+day;Turning+curiosity+into+code+%E2%9C%A8"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=21&duration=3000&pause=1000&color=C4638E&center=true&vCenter=true&width=650&lines=Hey+there!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Exploring+AI%2C+ML+%26+Generative+AI;Building+projects+and+learning+every+day;Turning+curiosity+into+code+%E2%9C%A8"
+  />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=21&duration=3000&pause=1000&color=C4638E&center=true&vCenter=true&width=650&lines=Hey+there!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Exploring+AI%2C+ML+%26+Generative+AI;Building+projects+and+learning+every+day;Turning+curiosity+into+code+%E2%9C%A8"
+    alt="Typing SVG introduction"
+  />
+</picture>
 
 <br/>
 
@@ -38,7 +58,11 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:5E3750,50:8C5275,100:4E3D6E&height=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
+</picture>
 
 ## 🌷 About Me
 
@@ -104,7 +128,11 @@ me.say_hi()
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:4E3D6E,50:8C5275,100:5E3750&height=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
+</picture>
 
 ## 🎀 Tech Stack & Tools
 
@@ -115,13 +143,21 @@ me.say_hi()
     <td width="50%" align="center" valign="top">
       <h4>💻 Programming Languages</h4>
       <p>
-        <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript&theme=light" alt="Python, C++, Java, JavaScript"/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,cpp,java,javascript&theme=dark"/>
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,cpp,java,javascript&theme=light"/>
+          <img src="https://skillicons.dev/icons?i=python,cpp,java,javascript&theme=light" alt="Python, C++, Java, JavaScript"/>
+        </picture>
       </p>
     </td>
     <td width="50%" align="center" valign="top">
       <h4>🌐 Web Development & Databases</h4>
       <p>
-        <img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mongodb,mysql,postgres&theme=light&perline=4" alt="HTML, CSS, Bootstrap, Node.js, Express, MongoDB, MySQL, PostgreSQL"/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mongodb,mysql,postgres&theme=dark&perline=4"/>
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mongodb,mysql,postgres&theme=light&perline=4"/>
+          <img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,mongodb,mysql,postgres&theme=light&perline=4" alt="HTML, CSS, Bootstrap, Node.js, Express, MongoDB, MySQL, PostgreSQL"/>
+        </picture>
       </p>
     </td>
   </tr>
@@ -129,7 +165,11 @@ me.say_hi()
     <td width="50%" align="center" valign="top">
       <h4>🤖 AI / ML & Data Science</h4>
       <p>
-        <img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python"/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark"/>
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python&theme=light"/>
+          <img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python"/>
+        </picture>
       </p>
       <p>
         <img src="https://img.shields.io/badge/Pandas-F8C8DC?style=for-the-badge&logo=pandas&logoColor=5E4657" alt="Pandas"/>
@@ -140,7 +180,11 @@ me.say_hi()
     <td width="50%" align="center" valign="top">
       <h4>🛠️ Developer Tools</h4>
       <p>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=light" alt="Git, GitHub, VS Code, Postman, Linux"/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark"/>
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=light"/>
+          <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=light" alt="Git, GitHub, VS Code, Postman, Linux"/>
+        </picture>
       </p>
     </td>
   </tr>
@@ -150,7 +194,11 @@ me.say_hi()
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:5E3750,50:8C5275,100:4E3D6E&height=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
+</picture>
 
 ## ✨ Featured Projects
 
@@ -201,40 +249,78 @@ me.say_hi()
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:4E3D6E,50:8C5275,100:5E3750&height=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
+</picture>
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
 <p align="center">
-  <img
-    width="53%"
-    src="https://github-readme-stats.vercel.app/api?username=muskannnngupta&show_icons=true&hide_border=false&rank_icon=github&bg_color=FFF5F9&border_color=F5D0E0&title_color=C4638E&text_color=5E4657&icon_color=E295B5&ring_color=C9B6E4&border_radius=12"
-    alt="Muskan Gupta's GitHub Stats"
-  />
-  <img
-    width="45%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=muskannnngupta&layout=compact&hide_border=false&bg_color=FFF5F9&border_color=F5D0E0&title_color=C4638E&text_color=5E4657&border_radius=12&card_width=335"
-    alt="Muskan Gupta's Top Languages"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=muskannnngupta&show_icons=true&hide_border=false&rank_icon=github&bg_color=1F1722&border_color=4E3347&title_color=F8C8DC&text_color=F0E6EF&icon_color=E6A9C5&ring_color=D6C2F0&border_radius=12"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api?username=muskannnngupta&show_icons=true&hide_border=false&rank_icon=github&bg_color=FFF5F9&border_color=F5D0E0&title_color=C4638E&text_color=5E4657&icon_color=E295B5&ring_color=C9B6E4&border_radius=12"
+    />
+    <img
+      width="53%"
+      src="https://github-readme-stats.vercel.app/api?username=muskannnngupta&show_icons=true&hide_border=false&rank_icon=github&bg_color=FFF5F9&border_color=F5D0E0&title_color=C4638E&text_color=5E4657&icon_color=E295B5&ring_color=C9B6E4&border_radius=12"
+      alt="Muskan Gupta's GitHub Stats"
+    />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=muskannnngupta&layout=compact&hide_border=false&bg_color=1F1722&border_color=4E3347&title_color=F8C8DC&text_color=F0E6EF&border_radius=12&card_width=335"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=muskannnngupta&layout=compact&hide_border=false&bg_color=FFF5F9&border_color=F5D0E0&title_color=C4638E&text_color=5E4657&border_radius=12&card_width=335"
+    />
+    <img
+      width="45%"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=muskannnngupta&layout=compact&hide_border=false&bg_color=FFF5F9&border_color=F5D0E0&title_color=C4638E&text_color=5E4657&border_radius=12&card_width=335"
+      alt="Muskan Gupta's Top Languages"
+    />
+  </picture>
 </p>
 
 <br/>
 
 <p align="center">
-  <img
-    width="70%"
-    src="https://streak-stats.demolab.com?user=muskannnngupta&hide_border=false&background=FFF5F9&border=F5D0E0&stroke=F2D5E3&ring=E295B5&fire=D4749E&currStreakNum=6B3F5B&sideNums=6B3F5B&currStreakLabel=C4638E&sideLabels=C4638E&dates=8F6F87&border_radius=12"
-    alt="Muskan Gupta's GitHub Streak"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://streak-stats.demolab.com?user=muskannnngupta&hide_border=false&background=1F1722&border=4E3347&stroke=3D2838&ring=E6A9C5&fire=F5A6C8&currStreakNum=FFE4EE&sideNums=FFE4EE&currStreakLabel=F8C8DC&sideLabels=F8C8DC&dates=C4A5BC&border_radius=12"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://streak-stats.demolab.com?user=muskannnngupta&hide_border=false&background=FFF5F9&border=F5D0E0&stroke=F2D5E3&ring=E295B5&fire=D4749E&currStreakNum=6B3F5B&sideNums=6B3F5B&currStreakLabel=C4638E&sideLabels=C4638E&dates=8F6F87&border_radius=12"
+    />
+    <img
+      width="70%"
+      src="https://streak-stats.demolab.com?user=muskannnngupta&hide_border=false&background=FFF5F9&border=F5D0E0&stroke=F2D5E3&ring=E295B5&fire=D4749E&currStreakNum=6B3F5B&sideNums=6B3F5B&currStreakLabel=C4638E&sideLabels=C4638E&dates=8F6F87&border_radius=12"
+      alt="Muskan Gupta's GitHub Streak"
+    />
+  </picture>
 </p>
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:5E3750,50:8C5275,100:4E3D6E&height=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8C8DC,50:FFF0F5,100:E6D9F7&height=2" alt="" width="100%"/>
+</picture>
 
 ## 🐍 My Contribution Journey
 
@@ -258,7 +344,11 @@ me.say_hi()
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:4E3D6E,50:8C5275,100:5E3750&height=2"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:E6D9F7,50:FFF0F5,100:F8C8DC&height=2" alt="" width="100%"/>
+</picture>
 
 ## 💌 Let's Connect & Build Something Together!
 
@@ -288,11 +378,21 @@ I'm always excited to connect with developers, explore new technologies and coll
 
 <br/>
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:E6D9F7,45:FFDCE8,100:F8C8DC&height=120&section=footer"
-  alt="Pastel-pink waving footer"
-  width="100%"
-/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2E213D,45:59344D,100:3D2436&height=120&section=footer"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:E6D9F7,45:FFDCE8,100:F8C8DC&height=120&section=footer"
+  />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:E6D9F7,45:FFDCE8,100:F8C8DC&height=120&section=footer"
+    alt="Pastel-pink waving footer"
+    width="100%"
+  />
+</picture>
 
 **"Learning never stops, and neither does curiosity."** 💗
 
