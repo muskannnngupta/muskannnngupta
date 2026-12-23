@@ -1,10 +1,16 @@
 
 name: Generate Contribution Snake
 
+
 on:
-  schedule:
-    - cron: "0 * * * *"
+  repository_dispatch:
+    types: [leetcode-solution-uploaded]
+
   workflow_dispatch:
+
+  schedule:
+    - cron: "0 0 * * *"
+
 
 permissions:
   contents: write
